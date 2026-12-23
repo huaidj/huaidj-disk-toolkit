@@ -1,5 +1,7 @@
 # HuaiDJ 磁碟工具箱
 
+[English](README.md) · [简体中文](README.zh-CN.md) · 繁體中文
+
 製作開機 USB、依 DJ 設備挑選格式、保存 rekordbox USB 匯出資料。桌面程式、CLI、MCP 和 Skill 共用同一套核心。
 
 ## 先選一種用法
